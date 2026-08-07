@@ -1,129 +1,128 @@
 <div align="center">
 
-<img src="https://media.tenor.com/mCiM7CmGGI4AAAAC/naruto.gif" width="250"/>
+<!-- Header GIF & Typing Banner -->
+<img src="https://media.tenor.com/mCiM7CmGGI4AAAAC/naruto.gif" width="220" alt="Naruto Banner"/>
 
 # 👋 Olá! Eu sou Eduardo Lázaro
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Full+Stack+Engineer;Professor+%26+Academic+Researcher;MSc+Student+in+Computer+Vision;AI+%7C+Deep+Learning+%7C+Vision+Transformers;Building+Technology+That+Makes+Impact..." />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Full+Stack+Engineer;Professor+%26+Academic+Researcher;MSc+Student+in+Computer+Vision;AI+%7C+Deep+Learning+%7C+Vision+Transformers;Building+Technology+That+Makes+Impact..." alt="Typing SVG" />
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/eduardo-lazaro666/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/eduardolazaroo">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:eduardolazaroso@hotmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 </div>
 
 ---
 
-## 🚀 Sobre mim
+## 🚀 Sobre Mim
 
 ```yaml
 Nome: Eduardo Lázaro
 
-Acadêmico:
+Formação Acadêmica:
   - Mestrando em Ciência da Computação (Computer Vision - UNESP)
   - Pós-graduado em Engenharia de Software
   - Tecnólogo em Análise e Desenvolvimento de Sistemas
 
-Atuação:
+Atuação Profissional:
   - Professor Universitário (UNIVEM)
-  - Coordenador do Ensino Técnico
-  - Pesquisador em Inteligência Artificial
-  - Desenvolvedor Full Stack
+  - Coordenador do Ensino Técnico (Desenvolvimento de Sistemas)
+  - Pesquisador em Inteligência Artificial & Visão Computacional
+  - Engenheiro / Desenvolvedor Full Stack
 
-Pesquisa:
-  - Vision Transformers
-  - Token Selection
-  - Entropia e Textura
-  - Geometria Fractal
-  - Computer Vision
+Foco Científico:
+  - Vision Transformers (ViTs)
+  - Token Selection & Feature Reduction
+  - Entropia, Textura & Geometria Fractal
+  - Visão Computacional Aplicada
 
 Missão:
-  - Formar profissionais
-  - Construir tecnologia com impacto real
+  - Formar a próxima geração de desenvolvedores
+  - Desenvolver tecnologias inovadoras e de alto impacto
 ```
 
 ---
 
-## 🧠 Tech Stack
-
-<div align="center">
-
-### Front-end
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,react"/>
-
-### Back-end
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,python"/>
-
-### Banco de Dados
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb"/>
-
-### DevOps & Tools
-<img src="https://skillicons.dev/icons?i=docker,git,github,vscode,linux"/>
-
-### AI / Data
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch"/>
-
-### Research
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv"/>
-
-</div>
-
----
-
-## 👨‍🏫 Experiência
-
-💻 Atualmente atuo como:
-
-- Professor Universitário
-- Coordenador do Curso Técnico em Desenvolvimento de Sistemas
-- Mentor de projetos reais de software
-- Pesquisador em Inteligência Artificial
-
-🏢 Experiência profissional em:
-
-- Desenvolvimento Full Stack com Java + Spring Boot
-- APIs REST e Microsserviços
-- Angular e aplicações web escaláveis
-- Automações com Python
-- Vetorização semântica com Qdrant
-- Computer Vision
-- Deep Learning
-- Ambientes ágeis com Scrum
-
----
-
-## 🔬 Current Research
+## 🔬 Pesquisa Atual / Current Research
 
 ```python
 research_focus = {
-   "architecture": "Vision Transformers",
-   "domain": "Computer Vision",
-   "topics": [
-      "Token Selection",
-      "Entropy Features",
-      "Texture Analysis",
-      "Fractal Geometry",
-      "Feature Optimization"
-   ],
-   "goal": "Efficient and Generalizable Vision Models"
+    "architecture": "Vision Transformers (ViTs)",
+    "domain": "Computer Vision & Pattern Recognition",
+    "topics": [
+        "Token Selection Strategies",
+        "Entropy Feature Extraction",
+        "Texture Analysis",
+        "Fractal Geometry",
+        "Model Efficiency & Optimization"
+    ],
+    "goal": "Develop Efficient, Explainable & Generalizable Vision Models"
 }
 ```
 
 ---
 
-## 📊 GitHub Analytics
+## 🧠 Tech Stack & Ferramentas
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=eduardolazaroo&theme=tokyonight&show_icons=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardolazaroo&layout=compact&theme=tokyonight"/>
+| Categoria | Tecnologias |
+| :--- | :--- |
+| **Front-end** | <a href="#"><img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,react&theme=dark" alt="Frontend"/></a> |
+| **Back-end** | <a href="#"><img src="https://skillicons.dev/icons?i=java,spring,nodejs,python&theme=dark" alt="Backend"/></a> |
+| **IA & Pesquisa** | <a href="#"><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv&theme=dark" alt="AI Research"/></a> |
+| **Banco de Dados** | <a href="#"><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="Databases"/></a> |
+| **DevOps & Tools** | <a href="#"><img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode&theme=dark" alt="DevOps"/></a> |
 
 </div>
 
 ---
 
-## 🔥 GitHub Streak
+## 👨‍🏫 Experiência & Atuação
+
+💻 **Carreira & Projetos:**
+- **Ensino & Gestão:** Professor no UNIVEM e Coordenador do Curso Técnico em Desenvolvimento de Sistemas.
+- **Desenvolvimento Full Stack:** Construção de aplicações escaláveis com Java (Spring Boot), Angular e Node.js.
+- **Engenharia de IA:** Automações Python, busca vetorial semântica (Qdrant) e pipelines de Deep Learning.
+- **Metodologia:** Liderança técnica e facilitação de projetos em ambientes ágeis (Scrum / Kanban).
+
+---
+
+## 🎯 Áreas de Especialização
+
+```diff
++ Full Stack Development (Java / Spring Boot / Angular / Node.js)
++ Visão Computacional & Deep Learning (Vision Transformers)
++ Seleção de Tokens & Análise de Entropia / Texturas
++ Arquitetura de Software & Microsserviços
++ Vetorização Semântica & Busca Vetorial (Qdrant)
++ Docência Acadêmica & Mentoria Técnica
+```
+
+---
+
+## 📊 Estatísticas & Desempenho
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=eduardolazaroo&theme=tokyonight"/>
+<!-- GitHub Stats & Top Languages -->
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=eduardolazaroo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Eduardo's GitHub Stats"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardolazaroo&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+<br/><br/>
+
+<!-- GitHub Activity Graph (Em substituição aos troféus instáveis) -->
+<h3>📈 Gráfico de Atividade das Contribuições</h3>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=eduardolazaroo&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph"/>
 
 </div>
 
@@ -133,55 +132,24 @@ research_focus = {
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/eduardolazaroo/eduardolazaroo/output/github-contribution-grid-snake-dark.svg"/>
+<!-- O gráfico abaixo é atualizado automaticamente via GitHub Actions (.github/workflows/snake.yml) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardolazaroo/eduardolazaroo/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardolazaroo/eduardolazaroo/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/eduardolazaroo/eduardolazaroo/output/github-contribution-grid-snake-dark.svg">
+</picture>
 
 </div>
 
 ---
 
-## 🏆 GitHub Trophies
+## 🌐 Conecte-se comigo!
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=eduardolazaroo&theme=tokyonight&row=1&column=7"/>
-
-</div>
-
----
-
-## 🎯 Áreas de Especialização
-
-```diff
-+ Full Stack Development
-+ Software Architecture
-+ APIs & Microservices
-+ Artificial Intelligence
-+ Deep Learning
-+ Computer Vision
-+ Vision Transformers
-+ Semantic Search
-+ Data Analysis
-+ Technical Education
-+ Leadership
-```
-
----
-
-## 🌐 Vamos conectar?
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/eduardo-lazaro666/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://github.com/eduardolazaroo">
-<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="mailto:eduardolazaroso@hotmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-lazaro666/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eduardolazaroo)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eduardolazaroso@hotmail.com)
 
 </div>
 
@@ -191,16 +159,15 @@ research_focus = {
 
 ## 🍃 Discipline Beats Talent
 
-<img src="https://media.tenor.com/8P1P8WJ4W8AAAAAC/rock-lee-naruto.gif" width="380"/>
+<img src="https://media.tenor.com/8P1P8WJ4W8AAAAAC/rock-lee-naruto.gif" width="340" alt="Rock Lee GIF"/>
 
 ```diff
 + Hard Work
 + Consistency
-+ Research
-+ Teaching
-+ Innovation
++ Research & Innovation
++ Academic Passion
 ```
 
-### "A genius of hard work can beat a natural genius."
+> *"A genius of hard work can beat a natural genius."*
 
 </div>
