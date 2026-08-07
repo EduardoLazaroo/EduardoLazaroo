@@ -110,39 +110,6 @@ research_focus = {
 
 ---
 
-## 📊 Estatísticas & Desempenho
-
-<div align="center">
-
-<!-- GitHub Stats & Top Languages -->
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=eduardolazaroo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Eduardo's GitHub Stats"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardolazaroo&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-
-<br/><br/>
-
-<!-- GitHub Activity Graph (Em substituição aos troféus instáveis) -->
-<h3>📈 Gráfico de Atividade das Contribuições</h3>
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=eduardolazaroo&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph"/>
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<!-- O gráfico abaixo é atualizado automaticamente via GitHub Actions (.github/workflows/snake.yml) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardolazaroo/eduardolazaroo/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardolazaroo/eduardolazaroo/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/eduardolazaroo/eduardolazaroo/output/github-contribution-grid-snake-dark.svg">
-</picture>
-
-</div>
-
----
-
 ## 🌐 Conecte-se comigo!
 
 <div align="center">
