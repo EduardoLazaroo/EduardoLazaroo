@@ -87,6 +87,30 @@ research_focus = {
 
 ---
 
+## 📌 Projetos em Destaque
+
+### Pesquisa em IA & Visão Computacional
+
+| Projeto | Descrição | Stack |
+| :--- | :--- | :--- |
+| [**Tripartite XAI Engine**](https://github.com/EduardoLazaroo/tripartite-xai-engine) | Persistência híbrida (MySQL + Qdrant + MinIO) para evidências de explicabilidade, com pipeline ResNet50/Grad-CAM e artigo acadêmico | Python · PyTorch · Docker |
+| [**XAI Data Reduction**](https://github.com/EduardoLazaroo/xai_data_reduction) | Seleção de atributos guiada por explicabilidade (TreeSHAP + LIME) comparada a métodos clássicos | Python · SHAP · scikit-learn |
+| [**Medical VLM PEFT**](https://github.com/EduardoLazaroo/medical-vlm-peft) | Comparação de fine-tuning, adapters e LoRA em VLMs para radiografia de tórax | Python · PyTorch · PEFT |
+| [**Histopatologia PID**](https://github.com/EduardoLazaroo/histopatologia_pid) | Pipeline interpretável de processamento de imagens para detectar adenocarcinoma de cólon (LC25000) | Python · OpenCV |
+| [**Art Similarity Vector Search**](https://github.com/EduardoLazaroo/art-similarity-vector-search) | Busca de obras de arte por similaridade visual com embeddings EfficientNet indexados no Qdrant | Python · TensorFlow · Qdrant |
+
+### Aplicações Full Stack
+
+| Projeto | Descrição | Stack |
+| :--- | :--- | :--- |
+| [**NODUS (bus-company)**](https://github.com/EduardoLazaroo/bus-company) | PWA de gestão de transporte escolar: jornadas em tempo real, rotas, mensalidades e carteirinha digital | Java · Spring Boot · Angular · Docker |
+| [**NPCVerse**](https://github.com/EduardoLazaroo/cogna-persona) | NPCs com memória vetorial e estado emocional usando RAG | Python · Flask · Qdrant · MySQL |
+| [**Data Roots**](https://github.com/EduardoLazaroo/data-roots) | Exploração da produção agrícola brasileira (PAM/IBGE) com mapas, gráficos e relatórios por IA | Angular · FastAPI · Docker |
+| [**Professores AI**](https://github.com/EduardoLazaroo/professores-ai) | Assistente pedagógico para planos de aula e documentos escolares | Next.js · TypeScript |
+| [**TechRadar**](https://github.com/EduardoLazaroo/radar_tech) | Curadoria de notícias técnicas via RSS com pontuação de relevância | FastAPI · Angular · Docker |
+
+---
+
 ## 👨‍🏫 Experiência & Atuação
 
 💻 **Carreira & Projetos:**
