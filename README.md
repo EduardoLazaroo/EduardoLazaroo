@@ -1,164 +1,107 @@
-<div align="center">
-
-<!-- Header GIF & Typing Banner -->
-<img src="https://media.tenor.com/mCiM7CmGGI4AAAAC/naruto.gif" width="220" alt="Naruto Banner"/>
-
-# 👋 Olá! Eu sou Eduardo Lázaro
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Full+Stack+Engineer;Professor+%26+Academic+Researcher;MSc+Student+in+Computer+Vision;AI+%7C+Deep+Learning+%7C+Vision+Transformers;Building+Technology+That+Makes+Impact..." alt="Typing SVG" />
+<a href="https://eduardolazaro.vercel.app">
+  <img src="assets/banner.svg" width="100%" alt="Eduardo Lázaro: desenvolvedor, professor e pesquisador em IA. UNESP, UNIVEM, Marília, SP." />
+</a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/eduardo-lazaroo/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/eduardolazaroo">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:eduardolazaroso@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://eduardolazaro.vercel.app"><b>Site e portfólio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/eduardo-lazaroo/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:eduardolazaroso@hotmail.com"><b>E-mail</b></a>
 </p>
 
-</div>
+Comecei pelo código. Hoje dou aula na faculdade, coordeno um curso técnico e pesquiso como as máquinas enxergam. É para lá que estou indo: visão computacional e uma IA que sabe se explicar.
 
----
+- **Pesquiso** Vision Transformers e IA explicável no mestrado em Ciência da Computação da UNESP.
+- **Ensino** Aprendizado de Máquina, Redes Neurais, Python e desenvolvimento mobile no UNIVEM.
+- **Coordeno** o curso técnico de Desenvolvimento de Sistemas na rede estadual, em Marília.
+- **Construo** software de ponta a ponta com Java, Spring Boot, Angular e Python.
 
-## 🚀 Sobre Mim
+## Para onde a rede olhou?
 
-```yaml
-Nome: Eduardo Lázaro
+<a href="https://eduardolazaro.vercel.app/projeto/tripartite-xai-engine">
+  <img src="assets/pesquisa.svg" width="100%" alt="Foto de um cachorro ao lado do mapa Grad-CAM da rede neural. Resultados: 90,67% de acurácia no teste para câncer de cólon; 40 para 10 atributos com desempenho equivalente; 8 em 300 respostas mudaram quando a foto piorou." />
+</a>
 
-Formação Acadêmica:
-  - Mestrando em Ciência da Computação (Computer Vision - UNESP)
-  - Pós-graduado em Engenharia de Software
-  - Tecnólogo em Análise e Desenvolvimento de Sistemas
+O mapa colorido é real: mostra as partes da foto que mais pesaram na resposta da rede. Acertar é só metade do trabalho. A outra metade é saber se o modelo acertou pelo motivo certo.
 
-Atuação Profissional:
-  - Professor Universitário (UNIVEM)
-  - Coordenador do Ensino Técnico (Desenvolvimento de Sistemas)
-  - Pesquisador em Inteligência Artificial & Visão Computacional
-  - Engenheiro / Desenvolvedor Full Stack
+## Projetos
 
-Foco Científico:
-  - Vision Transformers (ViTs)
-  - Token Selection & Feature Reduction
-  - Entropia, Textura & Geometria Fractal
-  - Visão Computacional Aplicada
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/EduardoLazaroo/histopatologia_pid"><img src="assets/histopatologia_pid.webp" width="100%" alt="Lâmina de tecido com os núcleos segmentados" /></a>
+      <h3><a href="https://github.com/EduardoLazaroo/histopatologia_pid">Classificação Histopatológica</a></h3>
+      <p>Separa adenocarcinoma de tecido benigno em lâminas digitais, usando só 6 dos 30 atributos visuais.</p>
+      <p><code>Python</code> <code>OpenCV</code> <code>scikit-learn</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/EduardoLazaroo/tripartite-xai-engine"><img src="assets/tripartite-xai-engine.webp" width="100%" alt="Foto de um cachorro, mapa de atenção e os três bancos de dados do projeto" /></a>
+      <h3><a href="https://github.com/EduardoLazaroo/tripartite-xai-engine">Tripartite XAI Engine</a></h3>
+      <p>Guarda e compara mapas de atenção para mostrar quando um modelo passa a olhar para o lugar errado.</p>
+      <p><code>PyTorch</code> <code>Qdrant</code> <code>MySQL</code> <code>MinIO</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/EduardoLazaroo/xai_data_reduction"><img src="assets/xai_data_reduction.webp" width="100%" alt="Gráfico de importância dos atributos do modelo" /></a>
+      <h3><a href="https://github.com/EduardoLazaroo/xai_data_reduction">XAI Data Reduction</a></h3>
+      <p>Usa explicabilidade para cortar 75% dos atributos e manter um desempenho equivalente.</p>
+      <p><code>SHAP</code> <code>LIME</code> <code>Optuna</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/EduardoLazaroo/pixel-to-real"><img src="assets/pixel-to-real.webp" width="100%" alt="Padrão de tons criado no computador e sua versão fotografada" /></a>
+      <h3><a href="https://github.com/EduardoLazaroo/pixel-to-real">Pixel to Real</a></h3>
+      <p>Cinco experimentos sobre o que se perde entre a imagem perfeita e a foto de uma câmera.</p>
+      <p><code>Python</code> <code>OpenCV</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/EduardoLazaroo/cogna-persona"><img src="assets/cogna-persona.webp" width="100%" alt="Conversa com um personagem e sua memória em pontos conectados" /></a>
+      <h3><a href="https://github.com/EduardoLazaroo/cogna-persona">NPCVerse</a></h3>
+      <p>Personagens de jogo com memória de longo prazo e humor que muda durante a conversa.</p>
+      <p><code>Flask</code> <code>Qdrant</code> <code>MySQL</code> <code>OpenAI</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/EduardoLazaroo/art-similarity-vector-search"><img src="assets/art-similarity-vector-search.webp" width="100%" alt="Pintura enviada e três obras parecidas encontradas" /></a>
+      <h3><a href="https://github.com/EduardoLazaroo/art-similarity-vector-search">Art Similarity</a></h3>
+      <p>Encontra pinturas parecidas pela própria imagem, sem depender de palavras-chave.</p>
+      <p><code>TensorFlow</code> <code>Qdrant</code> <code>Flask</code></p>
+    </td>
+  </tr>
+</table>
 
-Missão:
-  - Formar a próxima geração de desenvolvedores
-  - Desenvolver tecnologias inovadoras e de alto impacto
-```
+<details>
+<summary><b>Mais projetos</b></summary>
+<br />
 
----
-
-## 🔬 Pesquisa Atual / Current Research
-
-```python
-research_focus = {
-    "architecture": "Vision Transformers (ViTs)",
-    "domain": "Computer Vision & Pattern Recognition",
-    "topics": [
-        "Token Selection Strategies",
-        "Entropy Feature Extraction",
-        "Texture Analysis",
-        "Fractal Geometry",
-        "Model Efficiency & Optimization"
-    ],
-    "goal": "Develop Efficient, Explainable & Generalizable Vision Models"
-}
-```
-
----
-
-## 🧠 Tech Stack & Ferramentas
-
-<div align="center">
-
-| Categoria | Tecnologias |
+| Projeto | O que faz |
 | :--- | :--- |
-| **Front-end** | <a href="#"><img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,react&theme=dark" alt="Frontend"/></a> |
-| **Back-end** | <a href="#"><img src="https://skillicons.dev/icons?i=java,spring,nodejs,python&theme=dark" alt="Backend"/></a> |
-| **IA & Pesquisa** | <a href="#"><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv&theme=dark" alt="AI Research"/></a> |
-| **Banco de Dados** | <a href="#"><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="Databases"/></a> |
-| **DevOps & Tools** | <a href="#"><img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode&theme=dark" alt="DevOps"/></a> |
+| [Grad-CAM NoiseLab](https://github.com/EduardoLazaroo/gradcam_noiselab) | Mede quanto a explicação de uma rede muda quando a imagem recebe ruído |
+| [Medical VLM PEFT](https://github.com/EduardoLazaroo/medical-vlm-peft) | Compara fine-tuning, adapters e LoRA em modelos de visão e linguagem para raio-X de tórax |
+| [ClassifyLab](https://github.com/EduardoLazaroo/classifylab-multiclass-classification) | Compara modelos para classificar 7 variedades de feijão |
+| [MediaProcessing](https://github.com/EduardoLazaroo/mediaProcessing) | Cruza quadros, fala e narrativa de um vídeo |
+| [Emotionfy](https://github.com/EduardoLazaroo/emotion-IA) | Transforma a música que toca no Spotify em uma imagem |
+| [NODUS](https://eduardolazaro.vercel.app/projeto/bus-company) | Gestão de transporte escolar com jornadas em tempo real |
+| [Data-Roots](https://github.com/EduardoLazaroo/data-roots) | Mapa interativo da produção agrícola brasileira |
+| [Professores AI](https://github.com/EduardoLazaroo/professores-ai) | Gera planos de aula semanais e atividades |
+| [Vitrine de Alunos](https://github.com/EduardoLazaroo/vitrine-alunos) | Reúne os projetos web de 21 estudantes do técnico |
 
-</div>
+</details>
 
----
+## Ferramentas
 
-## 📌 Projetos em Destaque
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,java,spring,angular,ts,fastapi,flask,docker,mysql,postgres,git&perline=15" alt="Python, PyTorch, TensorFlow, OpenCV, scikit-learn, Java, Spring, Angular, TypeScript, FastAPI, Flask, Docker, MySQL, PostgreSQL e Git" />
+</p>
 
-### Pesquisa em IA & Visão Computacional
+<details>
+<summary><b>In English</b></summary>
+<br />
 
-| Projeto | Descrição | Stack |
-| :--- | :--- | :--- |
-| [**Tripartite XAI Engine**](https://github.com/EduardoLazaroo/tripartite-xai-engine) | Persistência híbrida (MySQL + Qdrant + MinIO) para evidências de explicabilidade, com pipeline ResNet50/Grad-CAM e artigo acadêmico | Python · PyTorch · Docker |
-| [**XAI Data Reduction**](https://github.com/EduardoLazaroo/xai_data_reduction) | Seleção de atributos guiada por explicabilidade (TreeSHAP + LIME) comparada a métodos clássicos | Python · SHAP · scikit-learn |
-| [**Medical VLM PEFT**](https://github.com/EduardoLazaroo/medical-vlm-peft) | Comparação de fine-tuning, adapters e LoRA em VLMs para radiografia de tórax | Python · PyTorch · PEFT |
-| [**Histopatologia PID**](https://github.com/EduardoLazaroo/histopatologia_pid) | Pipeline interpretável de processamento de imagens para detectar adenocarcinoma de cólon (LC25000) | Python · OpenCV |
-| [**Art Similarity Vector Search**](https://github.com/EduardoLazaroo/art-similarity-vector-search) | Busca de obras de arte por similaridade visual com embeddings EfficientNet indexados no Qdrant | Python · TensorFlow · Qdrant |
+I'm a software developer, university lecturer and MSc student in Computer Science at UNESP, Brazil. My research is about computer vision and explainable AI: models that see well and can show why they answered. I also teach machine learning at UNIVEM and coordinate a technical program in systems development.
 
-### Aplicações Full Stack
+Portfolio: [eduardolazaro.vercel.app](https://eduardolazaro.vercel.app)
 
-| Projeto | Descrição | Stack |
-| :--- | :--- | :--- |
-| [**NODUS (bus-company)**](https://github.com/EduardoLazaroo/bus-company) | PWA de gestão de transporte escolar: jornadas em tempo real, rotas, mensalidades e carteirinha digital | Java · Spring Boot · Angular · Docker |
-| [**NPCVerse**](https://github.com/EduardoLazaroo/cogna-persona) | NPCs com memória vetorial e estado emocional usando RAG | Python · Flask · Qdrant · MySQL |
-| [**Data Roots**](https://github.com/EduardoLazaroo/data-roots) | Exploração da produção agrícola brasileira (PAM/IBGE) com mapas, gráficos e relatórios por IA | Angular · FastAPI · Docker |
-| [**Professores AI**](https://github.com/EduardoLazaroo/professores-ai) | Assistente pedagógico para planos de aula e documentos escolares | Next.js · TypeScript |
-| [**TechRadar**](https://github.com/EduardoLazaroo/radar_tech) | Curadoria de notícias técnicas via RSS com pontuação de relevância | FastAPI · Angular · Docker |
+</details>
 
----
-
-## 👨‍🏫 Experiência & Atuação
-
-💻 **Carreira & Projetos:**
-- **Ensino & Gestão:** Professor no UNIVEM e Coordenador do Curso Técnico em Desenvolvimento de Sistemas.
-- **Desenvolvimento Full Stack:** Construção de aplicações escaláveis com Java (Spring Boot), Angular e Node.js.
-- **Engenharia de IA:** Automações Python, busca vetorial semântica (Qdrant) e pipelines de Deep Learning.
-- **Metodologia:** Liderança técnica e facilitação de projetos em ambientes ágeis (Scrum / Kanban).
-
----
-
-## 🎯 Áreas de Especialização
-
-```diff
-+ Full Stack Development (Java / Spring Boot / Angular / Node.js)
-+ Visão Computacional & Deep Learning (Vision Transformers)
-+ Seleção de Tokens & Análise de Entropia / Texturas
-+ Arquitetura de Software & Microsserviços
-+ Vetorização Semântica & Busca Vetorial (Qdrant)
-+ Docência Acadêmica & Mentoria Técnica
-```
-
----
-
-## 🌐 Conecte-se comigo!
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-lazaroo/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eduardolazaroo)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eduardolazaroso@hotmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-## 🍃 Discipline Beats Talent
-
-<img src="https://media.tenor.com/8P1P8WJ4W8AAAAAC/rock-lee-naruto.gif" width="340" alt="Rock Lee GIF"/>
-
-```diff
-+ Hard Work
-+ Consistency
-+ Research & Innovation
-+ Academic Passion
-```
-
-> *"A genius of hard work can beat a natural genius."*
-
-</div>
+<p align="center"><br /><i>"Um gênio do trabalho duro pode superar um gênio de nascença."</i><br />Rock Lee, Naruto 🍃</p>
